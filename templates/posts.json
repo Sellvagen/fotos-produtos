@@ -1,37 +1,8 @@
 [
-  {
-    "template": "balao",
-    "out": "exemplo_balao.png",
-    "tag": "NOVIDADE",
-    "destaque": "2 EM 1",
-    "destaque_sub": "Sanduicheira e grill para lanches rápidos.",
-    "imagem": "../7891356070891-1.jpg",
-    "produto": "Britânia Grill Toast",
-    "detalhe_1": "2 sanduíches de uma vez · 220V",
-    "whatsapp": "(64) 99273-1515"
-  },
-  {
-    "template": "passo",
-    "out": "exemplo_passo.png",
-    "kicker": "COMO USAR",
-    "numero": "5",
-    "passo": "Gire e a massa sai pelos furos",
-    "imagem": "../7897839701139-4.jpg",
-    "whatsapp": "(64) 99273-1515"
-  },
-  {
-    "template": "detalhes",
-    "out": "exemplo_detalhes.png",
-    "titulo": "Passa a roupa",
-    "titulo_destaque": "no cabide",
-    "subtitulo": "Philco PVP10VD · bivolt",
-    "spec_1_valor": "30 s",
-    "spec_1_nome": "para aquecer",
-    "spec_2_valor": "1200W",
-    "spec_2_nome": "de potência",
-    "spec_3_valor": "220 ml",
-    "spec_3_nome": "no reservatório",
-    "imagem": "../7891356106613-1.jpg",
-    "whatsapp": "(64) 99273-1515"
-  }
+  {"template":"balao","out":"proposta_1_balao.png","tag":"NOVIDADE","destaque":"2 EM 1","destaque_sub":"Sanduicheira e grill para lanches rápidos.","imagem":"../7891356070891-1.jpg","produto":"Britânia Grill Toast","detalhe_1":"2 sanduíches de uma vez · 220V","whatsapp":"(64) 99273-1515"},
+  {"template":"passo","out":"proposta_2_passo.png","kicker":"COMO USAR","numero":"5","passo":"Gire e a massa sai pelos furos","imagem":"../7897839701139-4.jpg","whatsapp":"(64) 99273-1515"},
+  {"template":"detalhes","out":"proposta_3_detalhes.png","titulo":"Passa a roupa","titulo_destaque":"no cabide","subtitulo":"Philco PVP10VD · bivolt","spec_1_valor":"30 s","spec_1_nome":"para aquecer","spec_2_valor":"1200W","spec_2_nome":"de potência","spec_3_valor":"220 ml","spec_3_nome":"no reservatório","imagem":"../7891356106613-1.jpg","whatsapp":"(64) 99273-1515"},
+  {"template":"c_editorial","out":"comunidade_1_editorial.png","destaque":"2 em 1","destaque_em":"grill","rotulo":"Sanduicheira","produto":"Britânia","detalhe_1":"Faz 2 sanduíches de uma vez. 220V.","imagem":"../7891356070891-1.jpg","whatsapp":"(64) 99273-1515"},
+  {"template":"c_stat","out":"comunidade_2_stat.png","numero":"5","rotulo":"Gire e a massa sai pelos furos","detalhe_1":"Cortador multiuso com 5 lâminas. Modo de usar em um gesto.","imagem":"../7897839701139-4.jpg","whatsapp":"(64) 99273-1515"},
+  {"template":"c_catalogo","out":"comunidade_3_catalogo.png","tag":"Novidade","produto":"Passadeira de roupa a vapor","detalhe_1":"Philco PVP10VD · 30 s para aquecer · 1200W · bivolt","imagem":"../7891356106613-1.jpg","whatsapp":"(64) 99273-1515"}
 ]

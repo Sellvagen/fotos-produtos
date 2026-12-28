@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"InterCC";src:url("fonts/Inter-Black.otf");font-weight:900}
+@font-face{font-family:"InterCC";src:url("fonts/Inter-ExtraBold.otf");font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"InterCC",Inter,Arial,sans-serif;background:#fff;color:#17304F}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden;background:#fff}
+.sweep{position:absolute;left:-200px;top:-120px;width:1000px;height:1000px;border-radius:50%;background:linear-gradient(135deg,#17304F,#0E2036)}
+.sweep2{position:absolute;right:-260px;bottom:-200px;width:800px;height:800px;border-radius:50%;background:linear-gradient(135deg,#F5C518,#C99A06)}
+.prod{position:absolute;left:150px;top:260px;width:780px;height:640px;display:flex;align-items:center;justify-content:center}
+.prod img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 26px 24px rgba(0,0,0,.35))}
+.tag{position:absolute;left:70px;top:80px;background:#F5C518;color:#17304F;font-size:34px;font-weight:900;padding:12px 24px;border-radius:10px;text-transform:uppercase}
+.name{position:absolute;left:70px;top:960px;width:940px;font-size:80px;font-weight:900;line-height:.95;text-transform:uppercase;letter-spacing:-2px;color:#17304F}
+.det{position:absolute;left:70px;top:1140px;font-size:32px;font-weight:800;color:#17304F}
+.price{position:absolute;right:70px;top:1100px;background:#17304F;color:#fff;font-size:52px;font-weight:900;padding:14px 26px;border-radius:14px}
+.logo{position:absolute;left:70px;bottom:50px;width:86px;height:86px;border-radius:12px;object-fit:cover}
+</style></head>
+<body><div class="card">
+  <div class="sweep"></div><div class="sweep2"></div>
+  <div class="tag">{{tag}}</div>
+  <div class="prod"><img src="{{imagem}}"></div>
+  <div class="name">{{produto}}</div>
+  <div class="det">{{detalhe_1}}</div>
+  <div class="logo-wrap"></div>
+  <img class="logo" src="assets/logo.png">
+</div></body></html>
