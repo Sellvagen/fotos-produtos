@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--blue:#0B4FD6;--yellow:#FFD500;--white:#FFFFFF}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"Arial Black",Arial,sans-serif;background:var(--white)}
+.card{position:relative;width:1080px;height:1350px;background:var(--white);overflow:hidden}
+.head{position:absolute;left:0;top:0;width:1080px;height:390px;background:var(--blue);padding:90px 80px}
+.h1{font-size:92px;line-height:1.05;color:var(--white)}
+.h1 span{color:var(--yellow)}
+.sub{font-family:Arial,sans-serif;font-weight:700;font-size:40px;color:var(--white);margin-top:26px}
+.spec{position:absolute;left:80px;top:500px;width:470px}
+.item{margin-bottom:58px}
+.val{font-size:84px;color:var(--blue);line-height:1}
+.lab{font-family:Arial,sans-serif;font-weight:700;font-size:38px;color:#111;margin-top:8px;border-top:6px solid var(--yellow);padding-top:8px;width:260px}
+.photo{position:absolute;right:20px;top:460px;width:560px;height:760px;object-fit:contain}
+.foot{position:absolute;left:0;bottom:0;width:1080px;height:120px;background:var(--yellow);display:flex;align-items:center;justify-content:flex-end;padding:0 80px;font-size:46px;color:var(--blue)}
+</style></head>
+<body><div class="card">
+  <div class="head"><div class="h1">{{titulo}}<br><span>{{titulo_destaque}}</span></div><div class="sub">{{subtitulo}}</div></div>
+  <div class="spec">
+    <div class="item"><div class="val">{{spec_1_valor}}</div><div class="lab">{{spec_1_nome}}</div></div>
+    <div class="item"><div class="val">{{spec_2_valor}}</div><div class="lab">{{spec_2_nome}}</div></div>
+    <div class="item"><div class="val">{{spec_3_valor}}</div><div class="lab">{{spec_3_nome}}</div></div>
+  </div>
+  <img class="photo" src="{{imagem}}">
+  <div class="foot">CC · Center Copos</div>
+</div></body></html>
