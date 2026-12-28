@@ -1,0 +1,5 @@
+[
+  {"template":"ff_ficha","out":"ff_1_ficha.png","tag":"Novidade · Britânia","titulo_1":"2 lanches","titulo_2":"de uma vez","subtitulo":"Sanduicheira e grill para o café da manhã e o lanche rápido.","imagem":"../7891356070891-1.jpg","cota":"2 sanduíches","spec_1_valor":"220 V","spec_1_nome":"tensão","spec_2_valor":"2 em 1","spec_2_nome":"sanduíche e grill","whatsapp":"(64) 99273-1515"},
+  {"template":"ff_bancada","out":"ff_2_bancada.png","titulo":"Roupa passada em 30 segundos.","subtitulo":"Passadeira a vapor portátil Philco PVP10VD.","imagem":"../7891356106613-1.jpg","spec_1_valor":"30 s","spec_1_nome":"para aquecer","spec_2_valor":"1200 W","spec_2_nome":"de potência","spec_3_valor":"220 ml","spec_3_nome":"no reservatório","whatsapp":"(64) 99273-1515"},
+  {"template":"ff_comercio","out":"ff_3_comercio.png","titulo":"Fatias iguais, no ritmo do balcão.","subtitulo":"Fatiador multiuso com 5 lâminas para o comércio e para casa.","imagem":"../7897839701139-4.jpg","whatsapp":"(64) 99273-1515"}
+]

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"InterFF";src:url("fonts/Inter-Black.otf") format("opentype");font-weight:900}
+@font-face{font-family:"InterFF";src:url("fonts/Inter-ExtraBold.otf") format("opentype");font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#17304F;--deep:#0E2036;--yellow:#F5C518;--white:#FFFFFF}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"InterFF",Inter,Arial,sans-serif;color:var(--navy)}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--white)}
+/* arco amarelo do logo, no canto inferior direito */
+.arc{position:absolute;right:-260px;bottom:-300px;width:900px;height:900px;border-radius:50%;background:var(--yellow)}
+.arc::after{content:"";position:absolute;inset:70px;border-radius:50%;background:var(--white)}
+.head{position:absolute;left:84px;top:96px;width:900px}
+.head .k{font-size:30px;font-weight:800;letter-spacing:-.2px;color:var(--navy);opacity:.75}
+.head h1{margin-top:18px;font-size:132px;line-height:.86;font-weight:900;letter-spacing:-5px}
+.head h1 span{display:block}
+.head p{margin-top:28px;font-size:36px;font-weight:800;line-height:1.2;max-width:640px}
+/* cota técnica: a régua mede o produto */
+.cota{position:absolute;left:150px;right:150px;top:800px;height:0;border-top:3px solid var(--navy)}
+.cota::before,.cota::after{content:"";position:absolute;top:-22px;width:3px;height:44px;background:var(--navy)}
+.cota::before{left:0}.cota::after{right:0}
+.cota .lbl{position:absolute;left:50%;top:-24px;transform:translateX(-50%);background:var(--white);padding:0 22px;font-size:34px;font-weight:900;letter-spacing:-.4px}
+.photo{position:absolute;left:190px;top:470px;width:700px;height:320px;mix-blend-mode:multiply;object-fit:contain}
+.spec{position:absolute;left:84px;right:84px;top:920px;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.spec div{border-top:3px solid var(--navy);padding:22px 0 26px}
+.spec b{display:block;font-size:72px;font-weight:900;letter-spacing:-2px;line-height:1}
+.spec span{display:block;margin-top:10px;font-size:30px;font-weight:800;opacity:.8}
+.pill{position:absolute;left:84px;top:1080px;background:var(--navy);color:var(--white);font-size:36px;font-weight:800;padding:18px 28px;border-radius:6px}
+.foot{position:absolute;left:0;right:0;bottom:0;height:120px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 84px;color:var(--white)}
+.foot .fone{font-size:44px;font-weight:900;letter-spacing:-.5px}
+.foot .fone small{display:block;font-size:22px;font-weight:800;margin-top:2px;color:var(--yellow);letter-spacing:0}
+.foot img{width:92px;height:92px;border-radius:14px;background:#fff;object-fit:cover}
+</style></head>
+<body><div class="card">
+  <div class="arc"></div>
+  <div class="head">
+    <div class="k">{{tag}}</div>
+    <h1><span>{{titulo_1}}</span><span>{{titulo_2}}</span></h1>
+    <p>{{subtitulo}}</p>
+  </div>
+  <img class="photo" src="{{imagem}}">
+  <div class="cota"><div class="lbl">{{cota}}</div></div>
+  <div class="spec">
+    <div><b>{{spec_1_valor}}</b><span>{{spec_1_nome}}</span></div>
+    <div><b>{{spec_2_valor}}</b><span>{{spec_2_nome}}</span></div>
+  </div>
+  <div class="foot">
+    <div class="fone">{{whatsapp}}<small>Caldas Novas · GO</small></div>
+    <img src="assets/logo.png">
+  </div>
+</div></body></html>

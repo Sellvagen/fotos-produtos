@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"InterFF";src:url("fonts/Inter-Black.otf") format("opentype");font-weight:900}
+@font-face{font-family:"InterFF";src:url("fonts/Inter-ExtraBold.otf") format("opentype");font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#17304F;--deep:#0E2036;--yellow:#F5C518;--white:#FFFFFF}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"InterFF",Inter,Arial,sans-serif;color:var(--navy)}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--white)}
+.head{position:absolute;left:84px;top:84px;width:912px}
+.head h1{font-size:112px;line-height:.9;font-weight:900;letter-spacing:-4px}
+.head p{margin-top:24px;font-size:36px;font-weight:800;line-height:1.2}
+/* foto recortada por uma faixa amarela, como o arco do logo */
+.frame{position:absolute;left:84px;right:84px;top:420px;height:490px;border-radius:28px;overflow:hidden;background:#F2F5F9}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame .arc{position:absolute;left:-80px;bottom:-190px;width:760px;height:460px;background:var(--yellow);border-radius:50%}
+.segs{position:absolute;left:84px;right:84px;top:940px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.segs div{background:var(--navy);color:var(--white);font-size:42px;font-weight:900;letter-spacing:-1px;padding:28px 30px;border-radius:18px}
+.segs div:nth-child(2n){background:var(--white);color:var(--navy);box-shadow:inset 0 0 0 4px var(--navy)}
+.foot{position:absolute;left:0;right:0;bottom:0;height:120px;background:var(--yellow);display:flex;align-items:center;justify-content:space-between;padding:0 84px;color:var(--navy)}
+.foot .fone{font-size:44px;font-weight:900;letter-spacing:-.5px}
+.foot .fone small{display:block;font-size:22px;font-weight:800;margin-top:2px;letter-spacing:0}
+.foot img{width:92px;height:92px;border-radius:14px;background:#fff;object-fit:cover}
+</style></head>
+<body><div class="card">
+  <div class="head">
+    <h1>{{titulo}}</h1>
+    <p>{{subtitulo}}</p>
+  </div>
+  <div class="frame"><img src="{{imagem}}"><div class="arc"></div></div>
+  <div class="segs">
+    <div>Padarias</div><div>Açougues</div>
+    <div>Restaurantes</div><div>Hotéis</div>
+  </div>
+  <div class="foot">
+    <div class="fone">{{whatsapp}}<small>Caldas Novas · GO</small></div>
+    <img src="assets/logo.png">
+  </div>
+</div></body></html>
