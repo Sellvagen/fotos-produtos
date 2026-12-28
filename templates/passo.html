@@ -1,30 +1,29 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--blue:#0B4FD6;--yellow:#FFD500;--white:#FFFFFF}
-body{width:1080px;height:1350px;overflow:hidden;font-family:"Arial Black",Arial,sans-serif;background:var(--white)}
-.card{position:relative;width:1080px;height:1350px;background:var(--white);overflow:hidden}
-.top{position:absolute;left:0;top:0;width:1080px;height:430px;background:var(--yellow);padding:70px 80px}
-.kicker{font-family:Arial,sans-serif;font-weight:700;font-size:44px;color:var(--blue);letter-spacing:2px}
-.row{display:flex;align-items:center;gap:36px;margin-top:20px}
-.num{font-size:260px;line-height:.9;color:var(--blue)}
-.txt{font-size:62px;line-height:1.12;color:#111}
-.photo{position:absolute;left:150px;top:500px;width:780px;height:640px;object-fit:contain}
-.dots{position:absolute;left:0;bottom:0;width:1080px;height:150px;background:var(--blue);display:flex;align-items:center;gap:22px;padding:0 80px}
-.dot{width:90px;height:16px;border-radius:8px;background:var(--yellow)}
-.dot.off{background:rgba(255,255,255,.35)}
-.mark{position:absolute;right:70px;top:1170px;width:0;height:0}
-.brand{position:absolute;right:80px;bottom:30px;color:var(--white);font-size:44px}
+.card{background:var(--white)}
+.top{position:absolute;left:0;top:0;width:1080px;height:470px;background:var(--yellow);padding:80px 70px}
+.kicker{display:inline-block;background:var(--blue);color:var(--white);font-size:34px;padding:10px 22px;border-radius:12px;letter-spacing:1px}
+.row{display:flex;align-items:center;gap:40px;margin-top:40px}
+.num{width:230px;height:230px;border-radius:50%;background:var(--blue);color:var(--yellow);font-size:170px;line-height:230px;text-align:center;flex:none}
+.txt{color:var(--ink);font-size:76px;line-height:.98;letter-spacing:-1px}
+.card-photo{left:70px;top:530px;width:940px;height:620px;border:10px solid var(--blue)}
+.dots{position:absolute;left:70px;top:1190px;display:flex;gap:14px}
+.dot{width:74px;height:14px;border-radius:7px;background:var(--blue)}
+.dot.off{background:#C9D9F7}
+.foot{background:var(--blue)}
+.foot .fone{color:var(--yellow)}
+.foot .logo{filter:brightness(0) invert(1)}
+.foot .logo path{stroke:var(--yellow)}
 </style></head>
 <body><div class="card">
   <div class="top">
-    <div class="kicker">{{kicker}}</div>
+    <span class="kicker">{{kicker}}</span>
     <div class="row"><div class="num">{{numero}}</div><div class="txt">{{passo}}</div></div>
   </div>
-  <img class="photo" src="{{imagem}}">
-  <div class="dots">
-    <div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot off"></div>
-    <div class="brand">CC</div>
+  <div class="card-photo" style="border-radius:36px"><img src="{{imagem}}"></div>
+  <div class="foot">
+    <div class="fone">{{whatsapp}}<small>CALDAS NOVAS · GO</small></div>
+    <svg class="logo" viewBox="0 0 100 100"><path d="M64 14 A36 36 0 1 0 64 86" fill="none" stroke="#FFD500" stroke-width="9" stroke-linecap="round"/><path d="M80 28 A24 24 0 1 0 80 72" fill="none" stroke="#FFD500" stroke-width="9" stroke-linecap="round"/></svg>
   </div>
 </div></body></html>

@@ -2,12 +2,13 @@
   {
     "template": "balao",
     "out": "exemplo_balao.png",
+    "tag": "NOVIDADE",
     "destaque": "2 EM 1",
-    "destaque_sub": "Sanduicheira e grill",
+    "destaque_sub": "Sanduicheira e grill para lanches rápidos.",
     "imagem": "../7891356070891-1.jpg",
-    "produto": "BRITÂNIA GRILL",
-    "detalhe_1": "2 sanduíches de uma vez",
-    "detalhe_2": "Use o nome e o detalhe do produto aqui"
+    "produto": "Britânia Grill Toast",
+    "detalhe_1": "2 sanduíches de uma vez · 220V",
+    "whatsapp": "(64) 99273-1515"
   },
   {
     "template": "passo",
@@ -15,20 +16,22 @@
     "kicker": "COMO USAR",
     "numero": "5",
     "passo": "Gire e a massa sai pelos furos",
-    "imagem": "../7897839701139-4.jpg"
+    "imagem": "../7897839701139-4.jpg",
+    "whatsapp": "(64) 99273-1515"
   },
   {
     "template": "detalhes",
     "out": "exemplo_detalhes.png",
     "titulo": "Passa a roupa",
     "titulo_destaque": "no cabide",
-    "subtitulo": "Nome do produto, modelo, voltagem",
+    "subtitulo": "Philco PVP10VD · bivolt",
     "spec_1_valor": "30 s",
     "spec_1_nome": "para aquecer",
     "spec_2_valor": "1200W",
     "spec_2_nome": "de potência",
     "spec_3_valor": "220 ml",
     "spec_3_nome": "no reservatório",
-    "imagem": "../7891356106613-1.jpg"
+    "imagem": "../7891356106613-1.jpg",
+    "whatsapp": "(64) 99273-1515"
   }
 ]

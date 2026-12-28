@@ -7,7 +7,7 @@ const path = require('path');
 
 const dir = __dirname;
 const posts = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
-const outDir = path.join(dir, "out");
+const outDir = path.join(dir, 'out');
 fs.mkdirSync(outDir, { recursive: true });
 
 (async () => {
@@ -15,6 +15,7 @@ fs.mkdirSync(outDir, { recursive: true });
   const page = await browser.newPage({ viewport: { width: 1080, height: 1350 } });
   for (const p of posts) {
     let html = fs.readFileSync(path.join(dir, p.template + '.html'), 'utf8');
+    html = html.replace(/<!--if:(\w+)-->([\s\S]*?)<!--\/if-->/g, (m, k, inner) => (p[k] ? inner : ''));
     html = html.replace(/\{\{(\w+)\}\}/g, (m, k) => (p[k] !== undefined ? p[k] : ''));
     const tmp = path.join(dir, '_render_' + p.template + '.html');
     fs.writeFileSync(tmp, html);
